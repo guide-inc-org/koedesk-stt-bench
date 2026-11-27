@@ -21,6 +21,7 @@ Multilingual speech-to-text benchmark, built and funded by [koedesk](https://koe
 - 2026-07-06: **v1 scope is Track A only** — Track B (fresh recorded audio) is cancelled, decided before any Track B measurement existed (Amendment 7). Track A's known limitation stands: public test sets may appear in engine training data.
 - 2026-07-06: All raw data (28,400 transcriptions with full API responses, plus per-cell scores) is published as a Hugging Face dataset with a browsable viewer: [huggingface.co/datasets/koedesk/stt-bench](https://huggingface.co/datasets/koedesk/stt-bench).
 - 2026-10-13: **No refresh is scheduled.** The quarterly refresh previously announced for 2026-10 will not take place, and §8's description of what this repository contains is corrected (Amendment 8). No number, scoring rule or data file changes.
+- 2026-11-27: **Amendment 9** adds ElevenLabs Scribe v3 and Microsoft MAI-Transcribe-2, declared and pushed before any measurement. MAI-Transcribe-2 was measured on 2026-11-27 on the same 12 × 200 FLEURS utterances; the Scribe v3 run moved to 2026-11-28 (same-day addendum). The 13 July engine variants were not re-run and none of their numbers change; the July scores file is kept as `results/scores-v1.json`.
 
 ## License
 

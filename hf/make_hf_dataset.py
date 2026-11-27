@@ -6,8 +6,9 @@ fixed column order, no timestamps injected). Run twice and diff to verify.
 
 Output layout (hf/out/):
   README.md                  dataset card (copied from hf/README.md)
-  data/transcriptions.parquet   28,400 rows, one per (engine, lang, utterance)
-  data/cell_scores.parquet      142 rows, one per (engine, lang) cell
+  data/transcriptions.parquet   one row per (engine, lang, utterance) — 28,400 for v1,
+                                33,200 after Amendment 9 (counts come from scores.json)
+  data/cell_scores.parquet      one row per (engine, lang) cell
   scores.json                verbatim copy of results/scores.json
 
 Usage:
@@ -29,9 +30,16 @@ SCORES = ROOT / "results" / "scores.json"
 CARD = ROOT / "hf" / "README.md"
 OUT = ROOT / "hf" / "out"
 
-EXPECTED_ROWS = 28_400
-EXPECTED_CELLS = 142
 UTTS_PER_CELL = 200
+
+
+def expected_counts() -> tuple[int, int]:
+    """(rows, cells) as stated by results/scores.json — v1 had 28,400 / 142; Amendment 9
+    adds two engines. The raw files must match scores.json exactly."""
+    track = json.loads(SCORES.read_text())["tracks"]["a"]
+    cells = sum(len(node["engines"]) for node in track.values())
+    rows = sum(c["n_utterances"] for node in track.values() for c in node["engines"].values())
+    return rows, cells
 
 
 def build_transcriptions() -> pd.DataFrame:
@@ -146,6 +154,7 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "data").mkdir(exist_ok=True)
 
+    EXPECTED_ROWS, EXPECTED_CELLS = expected_counts()
     tr = build_transcriptions()
     if len(tr) != EXPECTED_ROWS:
         sys.exit(f"transcriptions: {len(tr)} rows, expected {EXPECTED_ROWS}")
