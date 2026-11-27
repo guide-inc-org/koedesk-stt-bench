@@ -1,0 +1,64 @@
+{
+  "utt_id": "en_0036",
+  "lang": "en",
+  "engine": "mai_transcribe_2",
+  "duration_sec": 9.82,
+  "ref_text_raw": "The crash occurred high up in mountainous terrain, and is believed to have been the result of hostile fire.",
+  "ref_text_normalized": "the crash occurred high up in mountainous terrain and is believed to have been the result of hostile fire",
+  "timestamp_utc": "2026-11-27T14:53:47Z",
+  "text": "The crash occurred high up in mountainous terrain and is believed to have been the result of hostile fire.",
+  "latency_sec": 1.1226,
+  "params": {
+    "api_version": "2025-10-15",
+    "model": "MAI-Transcribe-2",
+    "mode": "model",
+    "locales": [
+      "en"
+    ],
+    "transcribe_style": null,
+    "profanity_filter_mode": null,
+    "phrase_count": 0,
+    "model_options": {
+      "transcribeStyle": "verbatim"
+    },
+    "note": "Amendment 9: MAI-Transcribe-2 pinned via enhancedMode.model; transcribeStyle=verbatim sent at enhancedMode.modelOptions.transcribeStyle (the MAI-Transcribe-2 documented location; verbatim is also its documented default), same condition as Amendment 2 condition 4; locale forced (R-2.2); phraseList never used (R-2.3)",
+    "definition": {
+      "locales": [
+        "en"
+      ],
+      "enhancedMode": {
+        "enabled": true,
+        "model": "MAI-Transcribe-2",
+        "modelOptions": {
+          "transcribeStyle": "verbatim"
+        }
+      }
+    }
+  },
+  "error": null,
+  "retries": 0,
+  "response_headers": {
+    "ms-azure-ai-mai-model": "mai-transcribe-2",
+    "ms-azure-ai-mai-request-id": "957bb8ff-9815-4ba7-9c56-8fc597a4e72d",
+    "csp-billing-usage": "CognitiveServices.SpeechServices.LLMSpeechMAITranscribe2=10",
+    "apim-request-id": "fc6b75ee-c3ed-4994-8fe9-82be04b709cf",
+    "x-ms-region": "Southeast Asia"
+  },
+  "raw_response": {
+    "durationMilliseconds": 9820,
+    "combinedPhrases": [
+      {
+        "text": "The crash occurred high up in mountainous terrain and is believed to have been the result of hostile fire."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 9820,
+        "text": "The crash occurred high up in mountainous terrain and is believed to have been the result of hostile fire.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

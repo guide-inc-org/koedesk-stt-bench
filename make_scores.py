@@ -66,6 +66,10 @@ PRICE_PER_AUDIO_HOUR_USD = {
     "google_stt_v2": 0.96,     # $0.016/min (0-500K min/mo tier)
     "deepgram": 0.258,         # nova-3 pre-recorded $0.0043/min PAYG
     "mai_transcribe": 0.36,    # Azure Fast Transcription SKU $0.36/h
+    # Amendment 9 (2026-11-27): list price at run date
+    "elevenlabs_v3": 0.20,     # elevenlabs.io/pricing/api, Scribe v3 batch, no add-ons
+    "mai_transcribe_2": 0.54,  # Azure Retail Prices API meter "MAI-Transcribe-2 AzSp Audio" (from 2026-10-01);
+                               # the pricing page shows $0.10 as a promotional offer until 2026-12-31
     "mistral_voxtral": 0.18,   # Voxtral Mini Transcribe V2 $0.003/min
     "amivoice": None,          # measured on free tier; paid list price is per-engine JPY
     "gemini": None,            # token-priced via CF AI Gateway; no per-hour list price

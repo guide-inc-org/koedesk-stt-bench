@@ -1,0 +1,64 @@
+{
+  "utt_id": "en_0010",
+  "lang": "en",
+  "engine": "mai_transcribe_2",
+  "duration_sec": 4.8,
+  "ref_text_raw": "Through the night between 150 and 200 copies were made, now known as \"Dunlap broadsides\".",
+  "ref_text_normalized": "through the night between 150 and 200 copies were made now known as dunlap broadsides",
+  "timestamp_utc": "2026-11-27T14:52:52Z",
+  "text": "Through the night, between 150 and 200 copies were made, now known as Dunlap Broadsides.",
+  "latency_sec": 0.8781,
+  "params": {
+    "api_version": "2025-10-15",
+    "model": "MAI-Transcribe-2",
+    "mode": "model",
+    "locales": [
+      "en"
+    ],
+    "transcribe_style": null,
+    "profanity_filter_mode": null,
+    "phrase_count": 0,
+    "model_options": {
+      "transcribeStyle": "verbatim"
+    },
+    "note": "Amendment 9: MAI-Transcribe-2 pinned via enhancedMode.model; transcribeStyle=verbatim sent at enhancedMode.modelOptions.transcribeStyle (the MAI-Transcribe-2 documented location; verbatim is also its documented default), same condition as Amendment 2 condition 4; locale forced (R-2.2); phraseList never used (R-2.3)",
+    "definition": {
+      "locales": [
+        "en"
+      ],
+      "enhancedMode": {
+        "enabled": true,
+        "model": "MAI-Transcribe-2",
+        "modelOptions": {
+          "transcribeStyle": "verbatim"
+        }
+      }
+    }
+  },
+  "error": null,
+  "retries": 0,
+  "response_headers": {
+    "ms-azure-ai-mai-model": "mai-transcribe-2",
+    "ms-azure-ai-mai-request-id": "139ec69f-c1ff-4a12-93d3-f04adc179aea",
+    "csp-billing-usage": "CognitiveServices.SpeechServices.LLMSpeechMAITranscribe2=5",
+    "apim-request-id": "be7526da-1533-453c-bb3f-9595dcf92525",
+    "x-ms-region": "Southeast Asia"
+  },
+  "raw_response": {
+    "durationMilliseconds": 4800,
+    "combinedPhrases": [
+      {
+        "text": "Through the night, between 150 and 200 copies were made, now known as Dunlap Broadsides."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 4800,
+        "text": "Through the night, between 150 and 200 copies were made, now known as Dunlap Broadsides.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}
