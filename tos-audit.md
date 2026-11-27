@@ -25,8 +25,10 @@
 | 11 | xAI | Grok Speech-to-Text (`/v1/stt`) | ❌ **禁止 → 除外（2026-07-04 maintainer decision）** | Enterprise Customer Agreement（API利用に適用・GSA承認版 June 2025 原文で確認）の禁止行為 **(j)項**: "use or permit the use of any tools in order to probe, scan or attempt to penetrate or **benchmark** any Services"。probe/scan/penetrateと並置でセキュリティ試験文脈と読む余地はあるが、"benchmark"が禁止リストに明記されている以上、AssemblyAI 2.4(f)と同基準で除外が整合。書面同意が得られればv1.1で追加可 |
 | 12 | Microsoft（MAI） | MAI-Transcribe-1.5（Azure Speech LLM Speech API 経由・2026-07-05 追加監査） | ⚠️ 条件付き | Microsoft first-party モデル＝#9 と同一の Product Terms「Competitive Benchmarking」条項（相互主義のみ・禁止なし・事前同意不要）が適用。MAI 固有の追加規約・AUP は不在。API は public preview（Preview 補足規約にもベンチ制限なし）。詳細 §2.11 |
 | 13 | Mistral AI | Voxtral Mini Transcribe V2（`voxtral-mini-latest`・2026-07-05 追加監査・**Amendment 5でエンジン#9として追加済み・実測は日付固定ID `voxtral-mini-2602`**） | ✅ 公開可（要目視再確認） | Commercial Terms of Service（2026-05-28）・Usage Policy（2026-06-11）・Additional Product Terms（2026-05-28）のいずれにもベンチマーク・競合分析・結果公表を制限する条項なし。詳細 §2.12 |
+| 14 | ElevenLabs | Scribe v3（`scribe_v3`・batch・2026-11-27 追加監査・**Amendment 9 でエンジン #10**） | ✅ 公開可 | ToS・Service-Specific Terms・Speech to Text Terms（3 つとも 2026-10-09 版）にベンチマーク・競合分析・結果公表を制限する条項なし。Scribe v3 は一般提供＝Beta Services Addendum（公表に事前の書面承認を求める守秘の条項を持つ）に当たらない。詳細 §2.13 |
+| 15 | Microsoft（MAI） | MAI-Transcribe-2（Azure Speech の fast transcription の `enhancedMode`・2026-11-27 追加監査・**Amendment 9 でエンジン #11**） | ⚠️ 条件付き | #12 と同じ Microsoft first-party（Azure が直に売るモデル）＝Product Terms の「Competitive Benchmarking」条項（相互主義のみ・禁止なし・事前同意不要）が 7/5 と同文で適用。詳細 §2.14 |
 
-**判定内訳**: ✅公開可 7／⚠️条件付き 3／❌禁止 2／❓要追加確認 1（下記「未確認事項」参照）
+**判定内訳**: ✅公開可 8／⚠️条件付き 4／❌禁止 2／❓要追加確認 1（下記「未確認事項」参照。14・15 は 2026-11-27 の Amendment 9 の追加監査）
 
 **特に危険な条項を持つプロバイダ**: **AssemblyAI**（ToS 2.4(f)で競合分析・ベンチマーク自体を明示的に禁止。公開の可否以前に、実測（API呼び出し）そのものが契約違反になり得る）と**xAI**（ECA (j)項に"benchmark"明記→除外決定）。次点で**Google Cloud**と**Microsoft Azure**（禁止ではないが、公開時に相手方への相互ベンチマーク機会付与や情報開示という「条件」が付く）。
 
@@ -155,6 +157,26 @@
   2. Mistral自身の公称値がFLEURS計測＝Track A公開セット。公開テストセットへの過学習可能性は全hostedエンジン共通の論点（Track B新規録音が対抗軸）だが、名指し比較の相手なので結果公表時に文脈として明記する価値あり
   3. `voxtral-mini-latest` はエイリアス＝将来モデルが差し替わる。実測時に日付固定版ID（例: `voxtral-mini-2602` 系）が列挙可能ならそちらを事前登録に記載する
 - **実測前の再確認事項**: ①~~アカウント開設~~ → **開設済みを確認（2026-07-05）**: 1Password「Mistral AI API Key - koedesk」= Mistral AI Studio Scale plan・Organization: guide・月末従量課金。キー疎通済み（/v1/models 72モデル・en/ja 各1発話の転写スモーク成功）。$0.003/分は請求ダッシュボードで初回実測後に一次確認 ②ToS 3文書の目視再確認（機械スキャンの負所見の裏取り）③`context_bias` パラメータは R-2.3（カスタム語彙禁止）により**使用しない**・diarization off・language明示 ④~~エイリアス問題~~ → **日付固定版ID `voxtral-mini-2602` の存在を /v1/models で確認済み**（`voxtral-mini-latest` の実体・Transcribe 2世代）。事前登録・実測とも `voxtral-mini-2602` を使用する
+
+### 2.13 ElevenLabs Scribe v3（2026-11-27 追加監査・Amendment 9）
+- **文書**: [Terms of Service (non-EEA)](https://elevenlabs.io/terms-of-use)（Last Updated: 09 October 2026）、[Service-Specific Terms](https://elevenlabs.io/service-specific-terms)（Last Updated: 09 October 2026）、[Speech to Text Terms](https://elevenlabs.io/speech-to-text-terms)（Last updated: October 09, 2026）、[Beta Services Addendum](https://elevenlabs.io/bsa)（Updated 13 November 2024）、[Models](https://elevenlabs.io/docs/overview/models)、[API pricing](https://elevenlabs.io/pricing/api)、[Introducing Scribe v3 and v3 Live](https://elevenlabs.io/blog/scribe-v3)
+- **アクセス日**: 2026-11-27
+- **ベンチマーク条項**: 3 つの規約とも、利用者によるベンチマークの実施・結果の公表を制限する条項なし。"benchmark" の出現は ToS の Section 2（ElevenLabs 自身が個人データを "benchmarking" などの目的で処理してよいという条項）の 1 か所だけで、7/4（§2.1）と同じ。"competitive"・"competing"・"competitor"・"reverse engineer"・"similar service" の出現は 3 つとも 0。
+- **Speech to Text Terms のモデル別の条項**: 「5. Scribe v2 Realtime」だけ。batch の Scribe v3 に固有の追加規約はない。
+- **Beta Services Addendum に当たらないことの確かめ**: ToS は "Beta Services (as defined in the Beta Services Addendum) are not considered "Services"" とし、付属規約 §1 は Beta Services を「一般の顧客に提供されていない、または alpha・beta・pilot・preview などと表示されたサービスや機能」と定める。付属規約 §5 には "You will not make any public announcements related to the Beta Services without our prior written approval" があるため、Scribe v3 がこれに当たらないことを確かめた: ① Models の頁は `scribe_v3` を "Our most accurate speech recognition model for recorded audio, successor to scribe_v2" と書き、alpha・beta・preview の表示がない ② API の料金表に一般の価格（$0.20／音声 1 時間・Scribe v2 と同じ）がある ③ 2026-11-10 に公開で発表された（ElevenLabs の blog）。→ 一般の顧客に提供されているモデルで、Beta Services に当たらない。
+- **判定**: ✅ 公開可（§2.1 と同じ）
+- **測りに関わる事実**: `model_id=scribe_v3` は v2 と同じ要求の形で受け付ける（2026-11-27 に、FLEURS でない音 1 本を本ベンチの 12 言語のコードで送り、12 回とも HTTP 200）。
+
+### 2.14 MAI-Transcribe-2（Microsoft・2026-11-27 追加監査・Amendment 9）
+- **文書**: [Microsoft Product Terms — Universal License Terms for Online Services](https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all)（頁に版の日付の記載なし・2026-11-27 に取得した本文で照合）、[MAI-Transcribe-2（Learn・ms.date 2026-11-20）](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe)、[Use Azure LLM Speech（Learn・ms.date 2026-11-24）](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech)、[Foundry Models sold directly by Azure](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure)、[Code of Conduct for Microsoft AI Services](https://learn.microsoft.com/en-us/legal/ai-code-of-conduct)、[Azure Speech pricing](https://azure.microsoft.com/en-us/pricing/details/speech/)、Azure Retail Prices API（`prices.azure.com/api/retail/prices`）
+- **アクセス日**: 2026-11-27
+- **モデルの素性**: Microsoft AI の first-party モデル。「Microsoft models sold by Azure」の頁は "MAI models available through Azure Speech in Foundry Tools: MAI-Voice and MAI-Transcribe" と書く＝§2.11 と同じく Microsoft Product Terms が適用され、パートナー向けの独自規約は適用されない。Learn の頁の対応モデルは `MAI-Transcribe-2`・`MAI-Transcribe-1.5`（"Deprecated on Dec 19, 2026"）・`MAI-Transcribe-1`（"Deprecated on Aug 20, 2026"）。
+- **適用条項**: 「Competitive Benchmarking」条項は §2.9 の引用と同文（2026-11-27 に取得した頁で照合）。頁の中の "benchmark" の出現はこの条項だけ。Code of Conduct for Microsoft AI Services に "benchmark" の出現はない。
+- **preview の表示**: 7/5（MAI-Transcribe-1.5）は Learn の頁に public preview・SLA なしの表示があった（Amendment 2 の条件 1）。2026-11-27 に取得した MAI-Transcribe の頁と LLM Speech の頁には、preview・SLA の表示が見当たらない。一般提供（GA）の日付を示す文書は見つけていない＝読めた事実だけを記録する。
+- **言語**: Learn の頁の言語の表で、MAI-Transcribe-2 は本ベンチの 12 言語（ja・en・zh〈Chinese (simplified)〉・ko・vi・id・th・de・fr・es・pt・ru）を全部対応。2026-11-27 に、FLEURS でない音 1 本を 12 言語の 2 字コードで送り、12 回とも HTTP 200（応答の頭 `ms-azure-ai-mai-model` は `mai-transcribe-2`）。
+- **送り方**: 文書では `enhancedMode.model="MAI-Transcribe-2"`、文体は `enhancedMode.modelOptions.transcribeStyle`（`verbatim`〈既定〉・`clean`）、言語は `locales`（1 つだけ）、api-version は 2025-10-15。
+- **価格（参考・規約ではない）**: Azure Speech の料金の頁は MAI Transcribe-2 を $0.10／音声 1 時間とし、脚注に "Limited-time promotional offer till 12/31/2026"。Azure Retail Prices API のメーター `MAI-Transcribe-2 AzSp Audio` は $0.54／1 Hour（effectiveStartDate 2026-10-01）。
+- **判定**: ⚠️ 条件付き公開可（§2.9・§2.11 と同じ条件＝(a) 再現の情報の提供〈公開リポジトリの作りで満たす〉(b) Microsoft による koedesk への反対のベンチマークの許容）
 
 ---
 
