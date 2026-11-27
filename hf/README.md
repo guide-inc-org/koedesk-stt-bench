@@ -56,7 +56,7 @@ One row per (engine variant, language, utterance).
 | `utt_id` | string | `{lang}_{index:04d}` — index into the FLEURS test split, dataset order |
 | `duration_sec` | float | Audio duration |
 | `ref_text_raw` | string | FLEURS reference transcription, untouched |
-| `ref_text_normalized` | string | Reference after the preregistered normalization pipeline |
+| `ref_text_normalized` | string | FLEURS's own normalized `transcription` field, untouched (scores are computed from `ref_text_raw` through this benchmark's normalizers, not from this column) |
 | `hypothesis` | string | Engine output text, untouched |
 | `latency_sec` | float | Wall-clock API latency for this utterance |
 | `timestamp_utc` | string | When the API call was made |
@@ -113,7 +113,7 @@ Test material is the [google/fleurs](https://huggingface.co/datasets/google/fleu
 
 ## Limitations
 
-This is **Track A only**: FLEURS is public and every commercial engine has plausibly trained on it. These numbers connect to vendor-claimed figures and the HF Open ASR Leaderboard; they do not prove real-world dictation accuracy. A planned Track B (fresh recorded audio) was cancelled before any measurement existed — see [Amendment 7](https://github.com/guide-inc-org/koedesk-stt-bench/blob/main/AMENDMENTS.md). The benchmark refreshes quarterly (§9 of the preregistration).
+This is **Track A only**: FLEURS is public and every commercial engine has plausibly trained on it. These numbers connect to vendor-claimed figures and the HF Open ASR Leaderboard; they do not prove real-world dictation accuracy. A planned Track B (fresh recorded audio) was cancelled before any measurement existed — see [Amendment 7](https://github.com/guide-inc-org/koedesk-stt-bench/blob/main/AMENDMENTS.md). No periodic refresh is scheduled ([Amendment 8](https://github.com/guide-inc-org/koedesk-stt-bench/blob/main/AMENDMENTS.md)).
 
 ## License and attribution
 
