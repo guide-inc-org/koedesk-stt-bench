@@ -1,0 +1,64 @@
+{
+  "utt_id": "zh_0115",
+  "lang": "zh",
+  "engine": "mai_transcribe_2",
+  "duration_sec": 4.86,
+  "ref_text_raw": "电视报道显示，有白烟从工厂里冒出。",
+  "ref_text_normalized": "电 视 报 道 显 示 有 白 烟 从 工 厂 里 冒 出",
+  "timestamp_utc": "2026-11-27T15:01:45Z",
+  "text": "电视报道显示，有白烟从工厂里冒出。",
+  "latency_sec": 0.8102,
+  "params": {
+    "api_version": "2025-10-15",
+    "model": "MAI-Transcribe-2",
+    "mode": "model",
+    "locales": [
+      "zh"
+    ],
+    "transcribe_style": null,
+    "profanity_filter_mode": null,
+    "phrase_count": 0,
+    "model_options": {
+      "transcribeStyle": "verbatim"
+    },
+    "note": "Amendment 9: MAI-Transcribe-2 pinned via enhancedMode.model; transcribeStyle=verbatim sent at enhancedMode.modelOptions.transcribeStyle (the MAI-Transcribe-2 documented location; verbatim is also its documented default), same condition as Amendment 2 condition 4; locale forced (R-2.2); phraseList never used (R-2.3)",
+    "definition": {
+      "locales": [
+        "zh"
+      ],
+      "enhancedMode": {
+        "enabled": true,
+        "model": "MAI-Transcribe-2",
+        "modelOptions": {
+          "transcribeStyle": "verbatim"
+        }
+      }
+    }
+  },
+  "error": null,
+  "retries": 0,
+  "response_headers": {
+    "ms-azure-ai-mai-model": "mai-transcribe-2",
+    "ms-azure-ai-mai-request-id": "56dc8d0c-2447-4cdc-9ea2-8ad3475fded8",
+    "csp-billing-usage": "CognitiveServices.SpeechServices.LLMSpeechMAITranscribe2=5",
+    "apim-request-id": "9f79d04e-4b77-4f77-be57-a72d678107d2",
+    "x-ms-region": "Southeast Asia"
+  },
+  "raw_response": {
+    "durationMilliseconds": 4860,
+    "combinedPhrases": [
+      {
+        "text": "电视报道显示，有白烟从工厂里冒出。"
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 4860,
+        "text": "电视报道显示，有白烟从工厂里冒出。",
+        "locale": "zh",
+        "confidence": 0
+      }
+    ]
+  }
+}

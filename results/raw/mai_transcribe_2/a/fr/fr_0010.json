@@ -1,0 +1,64 @@
+{
+  "utt_id": "fr_0010",
+  "lang": "fr",
+  "engine": "mai_transcribe_2",
+  "duration_sec": 8.1,
+  "ref_text_raw": "Par exemple, le format de photographie le plus courant au monde est le 35 mm ; c'était le format de pellicule le plus répandu à la fin de l'ère des films analogiques.",
+  "ref_text_normalized": "par exemple le format de photographie le plus courant au monde est le 35 mm c'était le format de pellicule le plus répandu à la fin de l'ère des films analogiques",
+  "timestamp_utc": "2026-11-27T15:34:18Z",
+  "text": "Par exemple, le format de photographie le plus courant du monde est le 35 mm. C'était le format de pellicule le plus répandu à la fin de l'ère des films analogiques.",
+  "latency_sec": 1.1516,
+  "params": {
+    "api_version": "2025-10-15",
+    "model": "MAI-Transcribe-2",
+    "mode": "model",
+    "locales": [
+      "fr"
+    ],
+    "transcribe_style": null,
+    "profanity_filter_mode": null,
+    "phrase_count": 0,
+    "model_options": {
+      "transcribeStyle": "verbatim"
+    },
+    "note": "Amendment 9: MAI-Transcribe-2 pinned via enhancedMode.model; transcribeStyle=verbatim sent at enhancedMode.modelOptions.transcribeStyle (the MAI-Transcribe-2 documented location; verbatim is also its documented default), same condition as Amendment 2 condition 4; locale forced (R-2.2); phraseList never used (R-2.3)",
+    "definition": {
+      "locales": [
+        "fr"
+      ],
+      "enhancedMode": {
+        "enabled": true,
+        "model": "MAI-Transcribe-2",
+        "modelOptions": {
+          "transcribeStyle": "verbatim"
+        }
+      }
+    }
+  },
+  "error": null,
+  "retries": 0,
+  "response_headers": {
+    "ms-azure-ai-mai-model": "mai-transcribe-2",
+    "ms-azure-ai-mai-request-id": "0f127e1a-323e-42c7-bdd0-584d177351f6",
+    "csp-billing-usage": "CognitiveServices.SpeechServices.LLMSpeechMAITranscribe2=9",
+    "apim-request-id": "f0032ada-0764-49b2-9631-323fa99a8947",
+    "x-ms-region": "Southeast Asia"
+  },
+  "raw_response": {
+    "durationMilliseconds": 8100,
+    "combinedPhrases": [
+      {
+        "text": "Par exemple, le format de photographie le plus courant du monde est le 35 mm. C'était le format de pellicule le plus répandu à la fin de l'ère des films analogiques."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 8100,
+        "text": "Par exemple, le format de photographie le plus courant du monde est le 35 mm. C'était le format de pellicule le plus répandu à la fin de l'ère des films analogiques.",
+        "locale": "fr",
+        "confidence": 0
+      }
+    ]
+  }
+}

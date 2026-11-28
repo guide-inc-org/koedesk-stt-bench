@@ -61,6 +61,35 @@
               "utterance_mean": 0.027416
             }
           },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.005347,
+                0.010448
+              ],
+              "corpus_rate": 0.007719,
+              "utterance_mean": 0.008052
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.08,
+            "rtf_p90": 0.136,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.016322,
+                0.027892
+              ],
+              "corpus_rate": 0.021919,
+              "utterance_mean": 0.022628
+            }
+          },
           "gemini": {
             "cer": {
               "ci95": [
@@ -264,6 +293,35 @@
               "utterance_mean": 0.024566
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.004173,
+                0.007479
+              ],
+              "corpus_rate": 0.005756,
+              "utterance_mean": 0.007297
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0862,
+            "rtf_p90": 0.1418,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.017322,
+                0.029237
+              ],
+              "corpus_rate": 0.023037,
+              "utterance_mean": 0.025507
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -355,9 +413,11 @@
         "headline_metric": "wer",
         "tie_groups": [
           [
+            "elevenlabs_v3",
             "openai",
             "gemini_31_pro",
             "mai_transcribe",
+            "mai_transcribe_2",
             "google_stt_v2"
           ],
           [
@@ -434,6 +494,35 @@
               ],
               "corpus_rate": 0.029115,
               "utterance_mean": 0.029478
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.010154,
+                0.019463
+              ],
+              "corpus_rate": 0.014417,
+              "utterance_mean": 0.015048
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.0965,
+            "rtf_p90": 0.1434,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.018841,
+                0.031691
+              ],
+              "corpus_rate": 0.024888,
+              "utterance_mean": 0.026301
             }
           },
           "gemini": {
@@ -639,6 +728,35 @@
               "utterance_mean": 0.029158
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.007635,
+                0.01492
+              ],
+              "corpus_rate": 0.011017,
+              "utterance_mean": 0.011078
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.1097,
+            "rtf_p90": 0.1627,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.01746,
+                0.029566
+              ],
+              "corpus_rate": 0.023245,
+              "utterance_mean": 0.023856
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -731,7 +849,9 @@
         "tie_groups": [
           [
             "openai",
-            "gemini_31_pro"
+            "mai_transcribe_2",
+            "gemini_31_pro",
+            "elevenlabs_v3"
           ],
           [
             "google_stt_v2",
@@ -809,6 +929,35 @@
               ],
               "corpus_rate": 0.016296,
               "utterance_mean": 0.018661
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.003933,
+                0.009915
+              ],
+              "corpus_rate": 0.006687,
+              "utterance_mean": 0.006869
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.0814,
+            "rtf_p90": 0.1075,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.009188,
+                0.018347
+              ],
+              "corpus_rate": 0.013612,
+              "utterance_mean": 0.014411
             }
           },
           "gemini": {
@@ -1014,6 +1163,35 @@
               "utterance_mean": 0.016967
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.003738,
+                0.007083
+              ],
+              "corpus_rate": 0.005336,
+              "utterance_mean": 0.005554
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0895,
+            "rtf_p90": 0.1255,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.012166,
+                0.021616
+              ],
+              "corpus_rate": 0.016679,
+              "utterance_mean": 0.017373
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -1105,18 +1283,24 @@
         "headline_metric": "wer",
         "tie_groups": [
           [
+            "elevenlabs_v3",
             "openai",
             "gemini_31_pro",
             "elevenlabs",
             "google_stt_v2",
-            "mai_transcribe",
-            "gemini_35_flash"
+            "mai_transcribe"
           ],
           [
-            "gemini_25_pro",
+            "mai_transcribe_2",
+            "gemini_35_flash",
+            "gemini_25_pro"
+          ],
+          [
             "mistral_voxtral",
             "gemini_31_flash_lite",
-            "gemini",
+            "gemini"
+          ],
+          [
             "whisper1"
           ],
           [
@@ -1182,6 +1366,35 @@
               ],
               "corpus_rate": 0.038991,
               "utterance_mean": 0.03973
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.008247,
+                0.013445
+              ],
+              "corpus_rate": 0.010763,
+              "utterance_mean": 0.011422
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.1011,
+            "rtf_p90": 0.1475,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.023827,
+                0.036116
+              ],
+              "corpus_rate": 0.029874,
+              "utterance_mean": 0.030472
             }
           },
           "gemini": {
@@ -1387,6 +1600,35 @@
               "utterance_mean": 0.033951
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.007642,
+                0.012534
+              ],
+              "corpus_rate": 0.009952,
+              "utterance_mean": 0.010691
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0974,
+            "rtf_p90": 0.1472,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.026753,
+                0.039633
+              ],
+              "corpus_rate": 0.032978,
+              "utterance_mean": 0.033461
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -1478,13 +1720,17 @@
         "headline_metric": "wer",
         "tie_groups": [
           [
+            "elevenlabs_v3",
+            "mai_transcribe_2",
             "mai_transcribe",
-            "gemini_31_pro",
-            "openai",
-            "elevenlabs"
+            "gemini_31_pro"
           ],
           [
-            "gemini_35_flash",
+            "openai",
+            "elevenlabs",
+            "gemini_35_flash"
+          ],
+          [
             "gemini_25_pro",
             "google_stt_v2",
             "mistral_voxtral"
@@ -1557,6 +1803,35 @@
               ],
               "corpus_rate": 0.020256,
               "utterance_mean": 0.022291
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.004451,
+                0.010795
+              ],
+              "corpus_rate": 0.007355,
+              "utterance_mean": 0.00758
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.0857,
+            "rtf_p90": 0.122,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.011679,
+                0.023256
+              ],
+              "corpus_rate": 0.017179,
+              "utterance_mean": 0.018266
             }
           },
           "gemini": {
@@ -1762,6 +2037,35 @@
               "utterance_mean": 0.028837
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.004023,
+                0.008105
+              ],
+              "corpus_rate": 0.005951,
+              "utterance_mean": 0.006263
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0909,
+            "rtf_p90": 0.1308,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.014181,
+                0.024181
+              ],
+              "corpus_rate": 0.018974,
+              "utterance_mean": 0.019993
+            }
+          },
           "openai": {
             "cer": {
               "ci95": [
@@ -1824,13 +2128,15 @@
         "headline_metric": "wer",
         "tie_groups": [
           [
+            "elevenlabs_v3",
             "google_stt_v2",
+            "mai_transcribe_2",
             "elevenlabs",
             "gemini_31_pro",
-            "gemini_25_pro",
-            "gemini_35_flash"
+            "gemini_25_pro"
           ],
           [
+            "gemini_35_flash",
             "gemini_31_flash_lite",
             "mai_transcribe",
             "openai"
@@ -1934,6 +2240,35 @@
               ],
               "corpus_rate": 0.026894,
               "utterance_mean": 0.026471
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.016584,
+                0.028775
+              ],
+              "corpus_rate": 0.022234,
+              "utterance_mean": 0.019973
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.092,
+            "rtf_p90": 0.1181,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.021317,
+                0.03161
+              ],
+              "corpus_rate": 0.026367,
+              "utterance_mean": 0.026045
             }
           },
           "gemini": {
@@ -2139,6 +2474,35 @@
               "utterance_mean": 0.023544
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.01331,
+                0.026345
+              ],
+              "corpus_rate": 0.019276,
+              "utterance_mean": 0.017636
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0858,
+            "rtf_p90": 0.1166,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.016684,
+                0.026529
+              ],
+              "corpus_rate": 0.021445,
+              "utterance_mean": 0.021395
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -2231,6 +2595,8 @@
         "tie_groups": [
           [
             "mai_transcribe",
+            "mai_transcribe_2",
+            "elevenlabs_v3",
             "elevenlabs",
             "gemini_31_pro"
           ],
@@ -2312,6 +2678,35 @@
               ],
               "corpus_rate": 0.100757,
               "utterance_mean": 0.095161
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.037835,
+                0.070237
+              ],
+              "corpus_rate": 0.053233,
+              "utterance_mean": 0.047412
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.0848,
+            "rtf_p90": 0.1143,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.085021,
+                0.126828
+              ],
+              "corpus_rate": 0.105367,
+              "utterance_mean": 0.101038
             }
           },
           "gemini": {
@@ -2517,6 +2912,35 @@
               "utterance_mean": 0.10292
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.036096,
+                0.06813
+              ],
+              "corpus_rate": 0.051097,
+              "utterance_mean": 0.04475
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0834,
+            "rtf_p90": 0.122,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.082248,
+                0.123627
+              ],
+              "corpus_rate": 0.102404,
+              "utterance_mean": 0.09784
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -2609,6 +3033,8 @@
         "tie_groups": [
           [
             "elevenlabs",
+            "mai_transcribe_2",
+            "elevenlabs_v3",
             "mai_transcribe"
           ],
           [
@@ -2691,6 +3117,35 @@
               ],
               "corpus_rate": 0.023423,
               "utterance_mean": 0.022277
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.00759,
+                0.013455
+              ],
+              "corpus_rate": 0.010466,
+              "utterance_mean": 0.010356
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.0798,
+            "rtf_p90": 0.1157,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.018287,
+                0.030448
+              ],
+              "corpus_rate": 0.024245,
+              "utterance_mean": 0.023808
             }
           },
           "gemini": {
@@ -2896,6 +3351,35 @@
               "utterance_mean": 0.025104
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.006594,
+                0.010942
+              ],
+              "corpus_rate": 0.008687,
+              "utterance_mean": 0.008612
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0806,
+            "rtf_p90": 0.1252,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.0199,
+                0.031612
+              ],
+              "corpus_rate": 0.025683,
+              "utterance_mean": 0.024343
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -2989,7 +3473,9 @@
           [
             "elevenlabs",
             "openai",
+            "elevenlabs_v3",
             "mai_transcribe",
+            "mai_transcribe_2",
             "gemini_31_pro",
             "google_stt_v2"
           ],
@@ -3066,6 +3552,35 @@
               ],
               "corpus_rate": 0.027697,
               "utterance_mean": 0.028377
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.007463,
+                0.016646
+              ],
+              "corpus_rate": 0.011718,
+              "utterance_mean": 0.012607
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.1018,
+            "rtf_p90": 0.14,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.017586,
+                0.032317
+              ],
+              "corpus_rate": 0.024532,
+              "utterance_mean": 0.025949
             }
           },
           "gemini": {
@@ -3271,6 +3786,35 @@
               "utterance_mean": 0.024543
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.00358,
+                0.007845
+              ],
+              "corpus_rate": 0.005557,
+              "utterance_mean": 0.006265
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0963,
+            "rtf_p90": 0.1377,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.013591,
+                0.024522
+              ],
+              "corpus_rate": 0.018729,
+              "utterance_mean": 0.020418
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -3362,15 +3906,17 @@
         "headline_metric": "wer",
         "tie_groups": [
           [
+            "mai_transcribe_2",
             "mai_transcribe",
             "google_stt_v2",
-            "gemini_31_pro",
+            "elevenlabs_v3",
+            "gemini_31_pro"
+          ],
+          [
             "gemini_25_pro",
             "elevenlabs",
             "gemini",
-            "openai"
-          ],
-          [
+            "openai",
             "gemini_35_flash",
             "gemini_31_flash_lite"
           ],
@@ -3426,6 +3972,28 @@
             "rtf_p90": 0.2699,
             "run_dates": [
               "2026-07-05"
+            ],
+            "wer": null
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.034818,
+                0.067091
+              ],
+              "corpus_rate": 0.048848,
+              "utterance_mean": 0.054706
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.1323,
+            "rtf_p90": 0.1973,
+            "run_dates": [
+              "2026-11-28"
             ],
             "wer": null
           },
@@ -3583,6 +4151,28 @@
             ],
             "wer": null
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.028951,
+                0.050233
+              ],
+              "corpus_rate": 0.038303,
+              "utterance_mean": 0.040216
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0952,
+            "rtf_p90": 0.1586,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": null
+          },
           "openai": {
             "cer": {
               "ci95": [
@@ -3631,14 +4221,18 @@
         "headline_metric": "cer",
         "tie_groups": [
           [
+            "mai_transcribe_2",
             "mai_transcribe",
-            "gemini_31_pro",
-            "google_stt_v2",
-            "gemini_35_flash"
+            "elevenlabs_v3"
           ],
           [
+            "gemini_31_pro",
+            "google_stt_v2",
+            "gemini_35_flash",
             "elevenlabs",
-            "openai",
+            "openai"
+          ],
+          [
             "gemini",
             "gemini_31_flash_lite",
             "gemini_25_pro"
@@ -3709,6 +4303,35 @@
               ],
               "corpus_rate": 0.031133,
               "utterance_mean": 0.031085
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.011809,
+                0.019816
+              ],
+              "corpus_rate": 0.015641,
+              "utterance_mean": 0.015706
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.1036,
+            "rtf_p90": 0.1398,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.021508,
+                0.033893
+              ],
+              "corpus_rate": 0.027566,
+              "utterance_mean": 0.028
             }
           },
           "gemini": {
@@ -3914,6 +4537,35 @@
               "utterance_mean": 0.030365
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.010817,
+                0.016711
+              ],
+              "corpus_rate": 0.013653,
+              "utterance_mean": 0.013614
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0856,
+            "rtf_p90": 0.1268,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.023681,
+                0.035339
+              ],
+              "corpus_rate": 0.02935,
+              "utterance_mean": 0.029768
+            }
+          },
           "openai": {
             "cer": {
               "ci95": [
@@ -3980,6 +4632,8 @@
           ],
           [
             "google_stt_v2",
+            "elevenlabs_v3",
+            "mai_transcribe_2",
             "mai_transcribe",
             "gemini_35_flash",
             "elevenlabs",
@@ -4056,6 +4710,35 @@
               ],
               "corpus_rate": 0.057474,
               "utterance_mean": 0.053544
+            }
+          },
+          "elevenlabs_v3": {
+            "cer": {
+              "ci95": [
+                0.038352,
+                0.074575
+              ],
+              "corpus_rate": 0.055375,
+              "utterance_mean": 0.041874
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "scribe_v3"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.2,
+            "rtf_p50": 0.0949,
+            "rtf_p90": 0.1379,
+            "run_dates": [
+              "2026-11-28"
+            ],
+            "wer": {
+              "ci95": [
+                0.039004,
+                0.060874
+              ],
+              "corpus_rate": 0.049581,
+              "utterance_mean": 0.044893
             }
           },
           "gemini": {
@@ -4261,6 +4944,35 @@
               "utterance_mean": 0.041646
             }
           },
+          "mai_transcribe_2": {
+            "cer": {
+              "ci95": [
+                0.034242,
+                0.069899
+              ],
+              "corpus_rate": 0.050918,
+              "utterance_mean": 0.038249
+            },
+            "empty_transcripts": 0,
+            "model_ids": [
+              "MAI-Transcribe-2"
+            ],
+            "n_utterances": 200,
+            "price_per_audio_hour_usd": 0.1,
+            "rtf_p50": 0.0944,
+            "rtf_p90": 0.1391,
+            "run_dates": [
+              "2026-11-27"
+            ],
+            "wer": {
+              "ci95": [
+                0.034968,
+                0.055452
+              ],
+              "corpus_rate": 0.044894,
+              "utterance_mean": 0.040602
+            }
+          },
           "mistral_voxtral": {
             "cer": {
               "ci95": [
@@ -4352,9 +5064,11 @@
         "headline_metric": "cer",
         "tie_groups": [
           [
+            "mai_transcribe_2",
             "mai_transcribe"
           ],
           [
+            "elevenlabs_v3",
             "gemini_31_pro",
             "openai"
           ],

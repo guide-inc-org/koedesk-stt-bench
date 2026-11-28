@@ -2,7 +2,7 @@
 
 Multilingual speech-to-text benchmark, built and funded by [koedesk](https://koedesk.app).
 
-**We do not pretend to be neutral** — koedesk uses ElevenLabs Scribe v2. Instead, everything you need to distrust us and re-run the benchmark yourself is published here: the preregistered methodology (committed *before* any headline run — see the commit history of `PREREGISTRATION.md`), all raw engine outputs, all scoring code, and the terms-of-service audit that decided which engines could be included at all. If Scribe loses in a language, that result is published unchanged.
+**We do not pretend to be neutral** — koedesk uses ElevenLabs Scribe v3 and Microsoft MAI-Transcribe-2. Instead, everything you need to distrust us and re-run the benchmark yourself is published here: the preregistered methodology (committed *before* any headline run — see the commit history of `PREREGISTRATION.md`), all raw engine outputs, all scoring code, and the terms-of-service audit that decided which engines could be included at all. If Scribe loses in a language, that result is published unchanged.
 
 ## Documents
 
@@ -21,6 +21,7 @@ Multilingual speech-to-text benchmark, built and funded by [koedesk](https://koe
 - 2026-07-06: **v1 scope is Track A only** — Track B (fresh recorded audio) is cancelled, decided before any Track B measurement existed (Amendment 7). Track A's known limitation stands: public test sets may appear in engine training data.
 - 2026-07-06: All raw data (28,400 transcriptions with full API responses, plus per-cell scores) is published as a Hugging Face dataset with a browsable viewer: [huggingface.co/datasets/koedesk/stt-bench](https://huggingface.co/datasets/koedesk/stt-bench).
 - 2026-10-13: **No refresh is scheduled.** The quarterly refresh previously announced for 2026-10 will not take place, and §8's description of what this repository contains is corrected (Amendment 8). No number, scoring rule or data file changes.
+- 2026-11-27: **Amendment 9** adds ElevenLabs Scribe v3 and Microsoft MAI-Transcribe-2, declared and pushed before any measurement. MAI-Transcribe-2 was measured on 2026-11-27 and Scribe v3 on 2026-11-28 (same-day addendum), on the same 12 × 200 FLEURS utterances; no request failed. The 13 July engine variants were not re-run and none of their numbers change; the July scores file is kept as `results/scores-v1.json`. koedesk is moving its product from Scribe v2 and MAI-Transcribe-1.5 to these two engines — the conflict of interest is stated in the amendment.
 
 ## License
 

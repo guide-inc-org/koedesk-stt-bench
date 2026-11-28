@@ -1,0 +1,64 @@
+{
+  "utt_id": "fr_0123",
+  "lang": "fr",
+  "engine": "mai_transcribe_2",
+  "duration_sec": 4.32,
+  "ref_text_raw": "De grandes zones plus au nord sont assez peu peuplées et certaines sont presque inhabitées à l'état sauvage.",
+  "ref_text_normalized": "de grandes zones plus au nord sont assez peu peuplées et certaines sont presque inhabitées à l'état sauvage",
+  "timestamp_utc": "2026-11-27T15:37:33Z",
+  "text": "De grandes zones plus au nord sont assez peuplées et certaines sont presque inhabitées à l'état sauvage.",
+  "latency_sec": 0.8211,
+  "params": {
+    "api_version": "2025-10-15",
+    "model": "MAI-Transcribe-2",
+    "mode": "model",
+    "locales": [
+      "fr"
+    ],
+    "transcribe_style": null,
+    "profanity_filter_mode": null,
+    "phrase_count": 0,
+    "model_options": {
+      "transcribeStyle": "verbatim"
+    },
+    "note": "Amendment 9: MAI-Transcribe-2 pinned via enhancedMode.model; transcribeStyle=verbatim sent at enhancedMode.modelOptions.transcribeStyle (the MAI-Transcribe-2 documented location; verbatim is also its documented default), same condition as Amendment 2 condition 4; locale forced (R-2.2); phraseList never used (R-2.3)",
+    "definition": {
+      "locales": [
+        "fr"
+      ],
+      "enhancedMode": {
+        "enabled": true,
+        "model": "MAI-Transcribe-2",
+        "modelOptions": {
+          "transcribeStyle": "verbatim"
+        }
+      }
+    }
+  },
+  "error": null,
+  "retries": 0,
+  "response_headers": {
+    "ms-azure-ai-mai-model": "mai-transcribe-2",
+    "ms-azure-ai-mai-request-id": "e9b1bf37-e6ee-4f2d-bd6b-fa20db27a96a",
+    "csp-billing-usage": "CognitiveServices.SpeechServices.LLMSpeechMAITranscribe2=5",
+    "apim-request-id": "bb33c177-1f8a-44ef-b90a-54f5e56caae7",
+    "x-ms-region": "Southeast Asia"
+  },
+  "raw_response": {
+    "durationMilliseconds": 4320,
+    "combinedPhrases": [
+      {
+        "text": "De grandes zones plus au nord sont assez peuplées et certaines sont presque inhabitées à l'état sauvage."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 4320,
+        "text": "De grandes zones plus au nord sont assez peuplées et certaines sont presque inhabitées à l'état sauvage.",
+        "locale": "fr",
+        "confidence": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "utt_id": "en_0100",
+  "lang": "en",
+  "engine": "mai_transcribe_2",
+  "duration_sec": 7.02,
+  "ref_text_raw": "Plants make oxygen which humans breathe, and they take in carbon-dioxide which humans exhale (that is, breathe out).",
+  "ref_text_normalized": "plants make oxygen which humans breathe and they take in carbon-dioxide which humans exhale that is breathe out",
+  "timestamp_utc": "2026-11-27T14:55:35Z",
+  "text": "Plants make oxygen, which humans breathe, and they take in carbon dioxide, which humans exhale, that is, breathe out.",
+  "latency_sec": 1.1332,
+  "params": {
+    "api_version": "2025-10-15",
+    "model": "MAI-Transcribe-2",
+    "mode": "model",
+    "locales": [
+      "en"
+    ],
+    "transcribe_style": null,
+    "profanity_filter_mode": null,
+    "phrase_count": 0,
+    "model_options": {
+      "transcribeStyle": "verbatim"
+    },
+    "note": "Amendment 9: MAI-Transcribe-2 pinned via enhancedMode.model; transcribeStyle=verbatim sent at enhancedMode.modelOptions.transcribeStyle (the MAI-Transcribe-2 documented location; verbatim is also its documented default), same condition as Amendment 2 condition 4; locale forced (R-2.2); phraseList never used (R-2.3)",
+    "definition": {
+      "locales": [
+        "en"
+      ],
+      "enhancedMode": {
+        "enabled": true,
+        "model": "MAI-Transcribe-2",
+        "modelOptions": {
+          "transcribeStyle": "verbatim"
+        }
+      }
+    }
+  },
+  "error": null,
+  "retries": 0,
+  "response_headers": {
+    "ms-azure-ai-mai-model": "mai-transcribe-2",
+    "ms-azure-ai-mai-request-id": "622bc243-7f57-4db9-a590-b880690bb2d4",
+    "csp-billing-usage": "CognitiveServices.SpeechServices.LLMSpeechMAITranscribe2=8",
+    "apim-request-id": "ea4d2135-c208-4141-a627-025b2565630f",
+    "x-ms-region": "Southeast Asia"
+  },
+  "raw_response": {
+    "durationMilliseconds": 7020,
+    "combinedPhrases": [
+      {
+        "text": "Plants make oxygen, which humans breathe, and they take in carbon dioxide, which humans exhale, that is, breathe out."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 7020,
+        "text": "Plants make oxygen, which humans breathe, and they take in carbon dioxide, which humans exhale, that is, breathe out.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

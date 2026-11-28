@@ -1,0 +1,64 @@
+{
+  "utt_id": "ja_0128",
+  "lang": "ja",
+  "engine": "mai_transcribe_2",
+  "duration_sec": 10.2,
+  "ref_text_raw": "消防隊は最終的に午後11時35分までに火を消しました。",
+  "ref_text_normalized": "消防隊は最終的に午後11時35分までに火を消しました",
+  "timestamp_utc": "2026-11-27T14:50:27Z",
+  "text": "消防隊は最終的に午後11時35分までに火を消しました。",
+  "latency_sec": 0.9016,
+  "params": {
+    "api_version": "2025-10-15",
+    "model": "MAI-Transcribe-2",
+    "mode": "model",
+    "locales": [
+      "ja"
+    ],
+    "transcribe_style": null,
+    "profanity_filter_mode": null,
+    "phrase_count": 0,
+    "model_options": {
+      "transcribeStyle": "verbatim"
+    },
+    "note": "Amendment 9: MAI-Transcribe-2 pinned via enhancedMode.model; transcribeStyle=verbatim sent at enhancedMode.modelOptions.transcribeStyle (the MAI-Transcribe-2 documented location; verbatim is also its documented default), same condition as Amendment 2 condition 4; locale forced (R-2.2); phraseList never used (R-2.3)",
+    "definition": {
+      "locales": [
+        "ja"
+      ],
+      "enhancedMode": {
+        "enabled": true,
+        "model": "MAI-Transcribe-2",
+        "modelOptions": {
+          "transcribeStyle": "verbatim"
+        }
+      }
+    }
+  },
+  "error": null,
+  "retries": 0,
+  "response_headers": {
+    "ms-azure-ai-mai-model": "mai-transcribe-2",
+    "ms-azure-ai-mai-request-id": "9b589e8a-2e03-44b9-b9c0-8f6bb5be37c2",
+    "csp-billing-usage": "CognitiveServices.SpeechServices.LLMSpeechMAITranscribe2=11",
+    "apim-request-id": "e63debc7-d7d5-4124-b88a-e329150106d9",
+    "x-ms-region": "Southeast Asia"
+  },
+  "raw_response": {
+    "durationMilliseconds": 10200,
+    "combinedPhrases": [
+      {
+        "text": "消防隊は最終的に午後11時35分までに火を消しました。"
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 10200,
+        "text": "消防隊は最終的に午後11時35分までに火を消しました。",
+        "locale": "ja",
+        "confidence": 0
+      }
+    ]
+  }
+}

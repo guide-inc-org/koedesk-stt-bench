@@ -57,7 +57,9 @@ ENGINE_NAMES = {
     "whisper1": "OpenAI whisper-1",
     "google_stt_v2": "Google STT v2 (Chirp 3)",
     "deepgram": "Deepgram Nova-3",
-    "mai_transcribe": "Microsoft MAI Transcribe (Azure Speech)",
+    "mai_transcribe": "Microsoft MAI-Transcribe-1.5 (Azure Speech)",
+    "mai_transcribe_2": "Microsoft MAI-Transcribe-2 (Azure Speech)",
+    "elevenlabs_v3": "ElevenLabs Scribe v3",
     "amivoice": "AmiVoice (会話_汎用)",
     "mistral_voxtral": "Mistral Voxtral Mini Transcribe V2",
     "gemini": "Gemini 2.5 Flash",
@@ -69,8 +71,26 @@ ENGINE_NAMES = {
 
 BENCH_LANGS = ["ja", "en", "zh", "ko", "vi", "id", "th", "de", "fr", "es", "pt", "ru"]
 
+# Engines declared by an amendment but not yet in results/scores.json. Each is shown
+# as a "measurement pending" row until its raw responses exist; once scored, the
+# engine renders like any other and its entry here has no effect.
+PENDING_ENGINES = {
+    "elevenlabs_v3": "scribe_v3",  # Amendment 9 addendum: run moved to 2026-11-28
+}
+
+# Thousands separator per locale, as the translations already wrote 28,400 (v1).
+# Counts are filled from results/scores.json ({n_engines}, {n_transcriptions}).
+THOUSANDS_SEP = {
+    "en": ",", "ja": ",", "kn": ",", "ml": ",", "ms": ",",
+    "bs": ".", "ca": ".", "da": ".", "de": ".", "el": ".", "es": ".", "gl": ".",
+    "hr": ".", "id": ".", "is": ".", "it": ".", "mk": ".", "nl": ".", "pt": ".",
+    "ro": ".", "tr": ".", "vi": ".",
+    "be": " ", "bg": " ", "cs": " ", "et": " ", "fi": " ", "fr": " ", "hu": " ",
+    "lv": " ", "no": " ", "pl": " ", "ru": " ", "sk": " ", "sv": " ", "uk": " ",
+}
+
 NOTE_KEYS = [
-    "note_scope", "note_coverage", "note_thai", "note_empty",
+    "note_scope", "note_amendment9", "note_coverage", "note_thai", "note_empty",
     "note_gemini25zh", "note_gloss", "note_gateway", "note_latency", "note_price",
 ]
 
@@ -145,6 +165,7 @@ td.tier { text-align: center; font-weight: 700; vertical-align: middle; }
 .koedesk-tag { background: var(--tag); color: var(--bg); border-radius: 4px;
   padding: 1px 6px; font-size: 0.72em; font-weight: 600; white-space: nowrap; }
 .notes li { margin-bottom: 8px; }
+td.pending { color: var(--muted); font-style: italic; }
 code { background: var(--card); border: 1px solid var(--line); border-radius: 4px;
   padding: 1px 5px; font-size: 0.9em; }
 footer { margin-top: 48px; color: var(--muted); font-size: 0.88em;
@@ -202,9 +223,14 @@ def ci_cell(block: dict | None) -> str:
     )
 
 
+def fmt_int(n: int, locale: str) -> str:
+    s = f"{n:,}"
+    return s.replace(",", THOUSANDS_SEP.get(locale, ","))
+
+
 def engine_label(key: str, t: T) -> str:
     name = esc(ENGINE_NAMES.get(key, key))
-    if key == "elevenlabs":
+    if key in ("elevenlabs_v3", "mai_transcribe_2"):
         name += (
             f' <span class="koedesk-tag" title="{esc(t("used_by_koedesk_title"))}">'
             f"{esc(t('used_by_koedesk'))}</span>"
@@ -297,6 +323,11 @@ def render(scores: dict, locale: str, t: T, all_strings: dict[str, dict]) -> str
         return sum(1 for lang in langs if tiers_by_lang[lang].get(e) == 1)
 
     matrix_engines = sorted(engines_seen, key=lambda e: (-t1_count(e), e))
+    pending = [e for e in PENDING_ENGINES if e not in engines_seen]
+    n_engines = len(engines_seen)
+    n_transcriptions = sum(
+        c["n_utterances"] for lang in langs for c in track[lang]["engines"].values()
+    )
 
     matrix_rows = []
     for e in matrix_engines:
@@ -310,6 +341,12 @@ def render(scores: dict, locale: str, t: T, all_strings: dict[str, dict]) -> str
         matrix_rows.append(
             f"<tr><th>{engine_label(e, t)}</th>{''.join(cells)}"
             f'<td class="t1count">{t1_count(e)}</td></tr>'
+        )
+    for e in pending:
+        matrix_rows.append(
+            f"<tr><th>{engine_label(e, t)}</th>"
+            f'<td class="na pending" colspan="{len(langs)}">{esc(t("pending_label"))}</td>'
+            f'<td class="na">—</td></tr>'
         )
     matrix_html = (
         '<table class="matrix"><thead><tr>'
@@ -345,6 +382,13 @@ def render(scores: dict, locale: str, t: T, all_strings: dict[str, dict]) -> str
                     + f"<td class=\"num\">{esc(', '.join(c['run_dates']))}</td>"
                     + "</tr>"
                 )
+        for e in pending:
+            rows.append(
+                '<tr><td class="tier">—</td>'
+                + f"<td class=\"engine\">{engine_label(e, t)}"
+                + f"<div class=\"model\">{esc(PENDING_ENGINES[e])}</div></td>"
+                + f'<td class="pending" colspan="6">{esc(t("pending_label"))}</td></tr>'
+            )
         n_utt = next(iter(node["engines"].values()))["n_utterances"]
         lang_sections.append(f"""
 <section id="{esc(lang)}">
@@ -377,7 +421,7 @@ def render(scores: dict, locale: str, t: T, all_strings: dict[str, dict]) -> str
 </head>
 <body>
 <div class="topbar"><h1>{esc(t('site_h1'))}</h1>{lang_selector(locale, t)}</div>
-<p class="subtitle">{t('subtitle')}</p>
+<p class="subtitle">{t('subtitle', n_engines=str(n_engines))}</p>
 {banner}
 <div class="coi">{t('coi_html')}</div>
 <div class="trackb">{t('trackb_html')}</div>
@@ -396,7 +440,7 @@ def render(scores: dict, locale: str, t: T, all_strings: dict[str, dict]) -> str
 <ul class="notes">{notes_html}</ul>
 
 <h2>{esc(t('repro_h'))}</h2>
-<p>{t('repro_html')}</p>
+<p>{t('repro_html', n_transcriptions=fmt_int(n_transcriptions, locale))}</p>
 
 <footer>
 <div><a href="{REPO_URL}">GitHub</a> · <a href="{HF_URL}">🤗 Hugging Face (raw data)</a></div>

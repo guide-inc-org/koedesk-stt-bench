@@ -1,0 +1,64 @@
+{
+  "utt_id": "ja_0123",
+  "lang": "ja",
+  "engine": "mai_transcribe_2",
+  "duration_sec": 9.06,
+  "ref_text_raw": "月面は岩石と塵でできています。月の外層は地殻と呼ばれています。",
+  "ref_text_normalized": "月面は岩石と塵でできています 月の外層は地殻と呼ばれています",
+  "timestamp_utc": "2026-11-27T14:50:18Z",
+  "text": "月面は岩石と塵でできています。月の外層は地殻と呼ばれています。",
+  "latency_sec": 0.9776,
+  "params": {
+    "api_version": "2025-10-15",
+    "model": "MAI-Transcribe-2",
+    "mode": "model",
+    "locales": [
+      "ja"
+    ],
+    "transcribe_style": null,
+    "profanity_filter_mode": null,
+    "phrase_count": 0,
+    "model_options": {
+      "transcribeStyle": "verbatim"
+    },
+    "note": "Amendment 9: MAI-Transcribe-2 pinned via enhancedMode.model; transcribeStyle=verbatim sent at enhancedMode.modelOptions.transcribeStyle (the MAI-Transcribe-2 documented location; verbatim is also its documented default), same condition as Amendment 2 condition 4; locale forced (R-2.2); phraseList never used (R-2.3)",
+    "definition": {
+      "locales": [
+        "ja"
+      ],
+      "enhancedMode": {
+        "enabled": true,
+        "model": "MAI-Transcribe-2",
+        "modelOptions": {
+          "transcribeStyle": "verbatim"
+        }
+      }
+    }
+  },
+  "error": null,
+  "retries": 0,
+  "response_headers": {
+    "ms-azure-ai-mai-model": "mai-transcribe-2",
+    "ms-azure-ai-mai-request-id": "dbe01b7f-8ebd-4ae0-a9a4-646a03567711",
+    "csp-billing-usage": "CognitiveServices.SpeechServices.LLMSpeechMAITranscribe2=10",
+    "apim-request-id": "ecbad40a-65f1-4b40-a2dc-9ab6000e1609",
+    "x-ms-region": "Southeast Asia"
+  },
+  "raw_response": {
+    "durationMilliseconds": 9060,
+    "combinedPhrases": [
+      {
+        "text": "月面は岩石と塵でできています。月の外層は地殻と呼ばれています。"
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 9060,
+        "text": "月面は岩石と塵でできています。月の外層は地殻と呼ばれています。",
+        "locale": "ja",
+        "confidence": 0
+      }
+    ]
+  }
+}
