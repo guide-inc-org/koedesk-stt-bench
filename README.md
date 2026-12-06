@@ -2,7 +2,7 @@
 
 Multilingual speech-to-text benchmark, built and funded by [koedesk](https://koedesk.app).
 
-**We do not pretend to be neutral** — koedesk uses ElevenLabs Scribe v3 and Microsoft MAI-Transcribe-2. Instead, everything you need to distrust us and re-run the benchmark yourself is published here: the preregistered methodology (committed *before* any headline run — see the commit history of `PREREGISTRATION.md`), all raw engine outputs, all scoring code, and the terms-of-service audit that decided which engines could be included at all. If Scribe loses in a language, that result is published unchanged.
+**We do not pretend to be neutral** — koedesk uses ElevenLabs Scribe v3 and Microsoft MAI-Transcribe-2.5 (not yet measured on this benchmark). Instead, everything you need to distrust us and re-run the benchmark yourself is published here: the preregistered methodology (committed *before* any headline run — see the commit history of `PREREGISTRATION.md`), all raw engine outputs, all scoring code, and the terms-of-service audit that decided which engines could be included at all. If Scribe loses in a language, that result is published unchanged.
 
 ## Documents
 

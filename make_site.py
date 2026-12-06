@@ -230,7 +230,7 @@ def fmt_int(n: int, locale: str) -> str:
 
 def engine_label(key: str, t: T) -> str:
     name = esc(ENGINE_NAMES.get(key, key))
-    if key in ("elevenlabs_v3", "mai_transcribe_2"):
+    if key == "elevenlabs_v3":
         name += (
             f' <span class="koedesk-tag" title="{esc(t("used_by_koedesk_title"))}">'
             f"{esc(t('used_by_koedesk'))}</span>"
